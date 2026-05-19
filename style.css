@@ -1,0 +1,135 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+nav{
+display: flex;
+justify-content: right;
+gap: 50px;
+
+}
+
+nav a{
+    text-decoration: none;
+    
+    color: #ffffff;
+    margin: 15px;
+    padding: 10px 20px;
+    background-color: #bf30db;
+    border-radius: 10px;
+}
+
+nav a:hover{
+    background-color: rgb(55, 0, 255);
+    font-size: 15px;
+}
+
+
+#eu{
+    border-radius:50%;
+    justify-content: right;
+    width: 370px;
+}
+        
+header{
+    background-color: blueviolet;
+    padding: 50px;
+}
+
+#apresentação{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: blueviolet;
+    height: 70vh;
+}
+
+#apresentação img{
+    font-size: 50px;
+    color: #ffffff;
+    border-radius: 100%;
+    background-color: blueviolet;
+}
+#apresentação h2{
+  text-align: left;
+  font-size: 30px;
+  background-color: blueviolet;
+  color: #ffffff;
+ 
+}
+
+table{
+    margin-top: 100px;
+    width: 1000px;
+    font-size: 50px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.linha1{
+background-color: #bf30db;
+text-align: center;
+color: #ffffff;
+}
+
+#habilidades{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+ 
+}
+
+#Olá{
+    color: #ffffff;
+    background-color: blueviolet;
+}
+
+#favoritos{
+    justify-content: center;
+}
+
+#cbf{
+    justify-content: center;
+}
+
+footer{
+    text-align: center;
+}
+
+#projetos{
+    color: #ffffff;
+    font-size: 90px;
+    margin-bottom: 50px;
+}
+    
+body{
+    background-color: blueviolet;
+}
+
+#meusprojetos{
+    height: 100vh;
+    margin-top: 100px;
+}
+
+#contatos{
+    margin-top: 100px;
+    border-radius: 2px solid;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+#meuscontatos{
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 50px;
+    text-decoration: none;
+}
+
+
+#contatos a{
+    text-decoration: none;
+}
